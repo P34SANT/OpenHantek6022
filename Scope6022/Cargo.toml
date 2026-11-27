@@ -1,0 +1,22 @@
+[package]
+name = "scope6022"
+version = "0.1.0"
+edition = "2024"
+description = "High-performance Windows-native oscilloscope for Hantek DSO-6022BE with GPU phosphor persistence"
+
+[dependencies]
+eframe = { version = "0.37", features = ["wgpu"] }
+nusb = "0.2"
+realfft = "3.5"
+bytemuck = { version = "1.25", features = ["derive"] }
+crossbeam-channel = "0.5"
+serde = { version = "1", features = ["derive"] }
+toml = "0.8"
+log = "0.4"
+env_logger = "0.11"
+
+[profile.release]
+opt-level = 3
+lto = "fat"
+codegen-units = 1
+strip = true

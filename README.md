@@ -1,3 +1,5 @@
+﻿> **Scope6022 (Pure-Rust Windows DSO & Power-Line Analyzer):** See [\Scope6022/\](Scope6022/README.md) for the Windows-native \wgpu\/WinUSB rewrite built on OpenHantek6022's FX2LP firmware & USB protocol.
+
 # OpenHantek6022
 [![GitHub CI](https://github.com/OpenHantek/OpenHantek6022/actions/workflows/build.yml/badge.svg)](https://github.com/OpenHantek/OpenHantek6022/actions/workflows/build.yml)
 [![Stability: Active](https://masterminds.github.io/stability/active.svg)](https://masterminds.github.io/stability/active.html)
@@ -63,8 +65,8 @@ Supported devices:
 * CH1 and CH2 name becomes red when input is clipped (bottom left).
 * Settable probe attenuation factor 1..1000 to accommodate a variety of different probes.
 * Measure and display Vpp, DC (average), AC, RMS and dB (of RMS) values as well as frequency of active channels.
-  Display as *dBV* (0 dBV = 1 V rms), *dBu* (0 dBu = 1 mW @ 600 Ω) or *dBm* (0 dBu = 1 mW @ 50 Ω) can be selected in Oscilloscope/Settings/Analysis.
-* Display the power dissipation for a load resistance of 1..1000 Ω (optional, can be set in Oscilloscope/Settings/Analysis).
+  Display as *dBV* (0 dBV = 1 V rms), *dBu* (0 dBu = 1 mW @ 600 Î©) or *dBm* (0 dBu = 1 mW @ 50 Î©) can be selected in Oscilloscope/Settings/Analysis.
+* Display the power dissipation for a load resistance of 1..1000 Î© (optional, can be set in Oscilloscope/Settings/Analysis).
 * Display the THD of the signal (optional, can be enabled in Oscilloscope/Settings/Analysis).
 * Show the musical note values and deviation in cent (*twelve equal*, A = 440 Hz) for audio frequencies
   (optional, can be enabled in Oscilloscope/Settings/Analysis). Useful to tune e.g. your electrical guitar.
@@ -78,7 +80,7 @@ Supported devices:
   Compare with trigger level
 * Time base 10 ns/div .. 10 s/div.
 * Sample rates 100, 200, 500 S/s, 1, 2, 5, 10, 20, 50, 100, 200, 500 kS/s, 1, 2, 5, 10, 12, 15, 24, 30 MS/s (24 & 30 MS/s in CH1-only mode, 48 MS/s not supported due to unstable USB data streaming).
-* Hardware input gain automatically selected based on vertical sensitivity: 1x (up to ±5 V for 1, 2 or 5 V/div), 2x (up to ±2.5 V for 500 mV/div), 5x (up to ±1 V for 200 mV/div) and 10x (up to ±500 mV for 20 or 50 mV/div).
+* Hardware input gain automatically selected based on vertical sensitivity: 1x (up to Â±5 V for 1, 2 or 5 V/div), 2x (up to Â±2.5 V for 500 mV/div), 5x (up to Â±1 V for 200 mV/div) and 10x (up to Â±500 mV for 20 or 50 mV/div).
 * Downsampling (up to 200x) increases resolution and SNR.
 * Calibration output square wave signal frequency can be selected between 32 Hz .. 100 kHz in small steps (*poor person's* signal generator).
 A [little HW modification](docs/HANTEK6022_Frequency_Generator_Modification.pdf) provides a jitter free HW-driven calibration output signal instead of the interrupt driven SW-output.
@@ -180,7 +182,7 @@ There is no point in supporting the LA input from OpenHantek.
 
 ### Offset Calibration
 The oscilloscope has quite a large zero point error. To calibrate the offset quickly, simply proceed as follows:
-1. Short-circuit both inputs, e.g. with a 50Ω terminating plug or by short-circuiting the probe inputs.
+1. Short-circuit both inputs, e.g. with a 50Î© terminating plug or by short-circuiting the probe inputs.
 2. Activate the menu setting Oscilloscope/Calibrate Offset.
 3. Set a slow timebase of 10..100 ms/div, resulting sample rate is 100..10 kS/s.
 4. Slowly select all voltage settings for CH1 and CH2 one after the other.
@@ -264,7 +266,7 @@ We welcome any reported GitHub issue if you have a problem with this software. S
 * [HScope for Android](https://www.martinloren.com/hscope/) A one-channel basic version is available free of charge (with in-app purchases).
 
 ## History
-The program was initially developed by [David Gräff and others](https://github.com/OpenHantek/openhantek/graphs/contributors)
+The program was initially developed by [David GrÃ¤ff and others](https://github.com/OpenHantek/openhantek/graphs/contributors)
 on [github.com/OpenHantek/openhantek](https://github.com/OpenHantek/openhantek),
 but David [stopped maintaining](https://github.com/OpenHantek/openhantek/issues/277) the programm in December 2018 and I took over. 
 
