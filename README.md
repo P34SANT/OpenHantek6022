@@ -1,6 +1,6 @@
 # Scope6022
 
-Pure-Rust Windows oscilloscope client for the Hantek DSO-6022BE (with a built-in DEMO signal generator), using the FX2LP firmware and USB protocol from [OpenHantek/OpenHantek6022](https://github.com/OpenHantek/OpenHantek6022) (GPL-3.0). Project source lives in `Scope6022/`.
+Pure-Rust Windows oscilloscope client for the Hantek DSO-6022BE (with a built-in DEMO signal generator), using the FX2LP firmware and USB protocol from [OpenHantek/OpenHantek6022](https://github.com/OpenHantek/OpenHantek6022) (GPL-3.0).
 
 ## Improvements over OpenHantek6022
 
@@ -13,10 +13,9 @@ Pure-Rust Windows oscilloscope client for the Hantek DSO-6022BE (with a built-in
 
 ## Build & Run (Windows)
 
-Requirements: Rust toolchain (MSVC). For physical hardware, bind the WinUSB driver to `04B4:6022` and `04B5:6022` using `utils\windows_drivers\openhantek\OpenHantek.inf` or Zadig.
+Requirements: Rust toolchain (MSVC). For physical hardware, bind the WinUSB driver to `04B4:6022` and `04B5:6022` using `drivers\OpenHantek.inf` or Zadig.
 
 ```powershell
-cd Scope6022
 cargo test
 cargo build --release
 .\target\release\scope6022.exe
